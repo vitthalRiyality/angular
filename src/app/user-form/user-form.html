@@ -1,0 +1,39 @@
+<form (ngSubmit)="submitForm()" #userForm="ngForm" class="user-form">
+  <div class="field">
+    <label for="name">Name</label>
+    <input
+    type="text"
+    id="name"
+    name="name"
+    [(ngModel)]="formData.name"
+    placeholder="Enter name"
+    required
+    />
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input
+    type="email"
+    id="email"
+    name="email"
+    [(ngModel)]="formData.email"
+    placeholder="Enter email"
+    required
+    />
+  </div>
+
+  <div class="field">
+    <label for="phone">Phone</label>
+    <input
+    type="text"
+    id="phone"
+    name="phone"
+    [(ngModel)]="formData.phone"
+    placeholder="Enter phone"
+    required
+    />
+  </div>
+
+  <button class="btn" type="submit" [disabled]="userForm.invalid">Submit</button>
+</form>

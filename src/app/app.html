@@ -1,0 +1,9 @@
+<app-header></app-header>
+
+<div style="max-width: 600px; margin: 20px auto;">
+    <h2>User Form</h2>
+    <app-user-form (formSubmitted)="onFormSubmit($event)"></app-user-form>
+    <app-user-display [userData]="submittedData"></app-user-display>
+</div>
+
+<app-footer></app-footer>rr

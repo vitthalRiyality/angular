@@ -1,0 +1,13 @@
+<div style="margin-top: 20px; padding: 12px; border: 1px solid #ddd; border-radius: 6px;">
+  <h3>Submitted Data</h3>
+
+  <div *ngIf="userData; else noData">
+    <p><strong>Name:</strong> {{ userData.name }}</p>
+    <p><strong>Email:</strong> {{ userData.email }}</p>
+    <p><strong>Phone:</strong> {{ userData.phone }}</p>
+  </div>
+
+  <ng-template #noData>
+    <p>No data submitted yet.</p>
+  </ng-template>
+</div>

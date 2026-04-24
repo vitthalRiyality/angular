@@ -1,0 +1,102 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  --bg: #0b1220;
+  --card: #0f1b33;
+  --text: #e7ecff;
+  --muted: rgba(231, 236, 255, 0.7);
+  --border: rgba(231, 236, 255, 0.14);
+  --primary: #4f7cff;
+  --primary-2: #6b8cff;
+  --danger: #ff4d5a;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --radius: 12px;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(900px 500px at 20% 10%, rgba(79, 124, 255, 0.2), transparent 55%),
+    radial-gradient(800px 500px at 80% 0%, rgba(107, 140, 255, 0.14), transparent 55%),
+    var(--bg);
+  color: var(--text);
+}
+
+/* Form card */
+.user-form {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.user-form .field {
+  display: grid;
+  gap: 8px;
+}
+
+.user-form label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.user-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(231, 236, 255, 0.16);
+  background: rgba(15, 27, 51, 0.85);
+  color: var(--text);
+  outline: none;
+  transition: border-color 120ms ease, box-shadow 120ms ease, transform 120ms ease;
+}
+
+.user-form input::placeholder {
+  color: rgba(231, 236, 255, 0.45);
+}
+
+.user-form input:focus {
+  border-color: rgba(79, 124, 255, 0.8);
+  box-shadow: 0 0 0 4px rgba(79, 124, 255, 0.2);
+}
+
+.user-form input.ng-invalid.ng-touched {
+  border-color: rgba(255, 77, 90, 0.75);
+  box-shadow: 0 0 0 4px rgba(255, 77, 90, 0.16);
+}
+
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, var(--primary-2), var(--primary));
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease, opacity 120ms ease;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0px);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
